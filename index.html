@@ -1,94 +1,95 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>わたしの好きなもの図鑑</title>
+  <title>わたしの好きなケーキ図鑑</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <!-- ★① サイトの名前とひとことを、自分のものに変える -->
   <header class="site-header">
-    <h1>わたしの好きなもの図鑑</h1>
-    <p>好きなものをまとめました</p>
+    <h1>わたしの好きなケーキ図鑑</h1>
+    <p>お気に入りのケーキを紹介します</p>
   </header>
 
   <div class="container">
     <main>
-      <h2>好きなもの</h2>
+      <h2>好きなケーキ</h2>
       <div class="tiles">
-        <!-- ★② タイル1枚 ＝ article 1つ。中身を自分の好きなものに変える（6枚以上） -->
+
         <article class="tile">
-          <!-- ★③ 写真を用意したら、下の div を img に置きかえる
-               例：<img src="images/cake.jpg" alt="いちごのショートケーキ"> -->
-          <div class="tile-img" style="background: #fbcfe8;"></div>
+          <img src="cake_images/shortcake.png" alt="いちごのショートケーキ">
           <div class="tile-body">
             <h3>ショートケーキ</h3>
-            <p>いちごが乗っているのが一番好き。</p>
+            <p>甘い生クリームと甘酸っぱいいちごの組み合わせが最高。</p>
           </div>
         </article>
 
         <article class="tile">
-          <div class="tile-img" style="background: #bfdbfe;"></div>
+          <img src="cake_images/cheesecake.png" alt="チーズケーキ">
           <div class="tile-body">
-            <h3>海</h3>
-            <p>夏の夕方の海をぼーっと見るのが好き。</p>
+            <h3>チーズケーキ</h3>
+            <p>濃厚なチーズのコクと、なめらかな口どけが魅力。</p>
           </div>
         </article>
 
         <article class="tile">
-          <div class="tile-img" style="background: #bbf7d0;"></div>
+          <img src="cake_images/mont_blanc.png" slt="モンブラン">
           <div class="tile-body">
-            <h3>山登り</h3>
-            <p>最近ハマり中。朝の森は空気がちがう。</p>
+            <h3>モンブラン</h3>
+            <p>栗の豊かな風味と、クリームの甘さがたまらない。</p>
           </div>
         </article>
 
         <article class="tile">
-          <div class="tile-img" style="background: #fde68a;"></div>
+          <img src="cake_images/mille_crepe.png" alt="ミルクレープ">
           <div class="tile-body">
-            <h3>ゲーム</h3>
-            <p>アクションゲームを毎晩少しずつ。</p>
+            <h3>ミルクレープ</h3>
+            <p>何層にも重なったクレープとクリームの食感が楽しい。</p>
           </div>
         </article>
 
         <article class="tile">
-          <div class="tile-img" style="background: #ddd6fe;"></div>
+          <img src="cake_images/gateau_chocolat.png" alt="ガトーショコラ">
           <div class="tile-body">
-            <h3>ギター</h3>
-            <p>練習3か月め。コードを4つ覚えた。</p>
+            <h3>ガトーショコラ</h3>
+            <p>チョコレートの濃厚な味わいと、しっとりした食感が好き。</p>
           </div>
         </article>
 
         <article class="tile">
-          <div class="tile-img" style="background: #fecaca;"></div>
+          <img src="cake_images/chocolate_terrine.png" alt="チョコレートテリーヌ">
           <div class="tile-body">
-            <h3>犬</h3>
-            <p>実家の犬。帰るとしっぽで迎えてくれる。</p>
+            <h3>チョコレートテリーヌ</h3>
+            <p>ずっしり濃厚で、なめらかな口どけを楽しめる。</p>
           </div>
         </article>
+
       </div>
     </main>
 
     <aside class="sidebar">
-      <!-- ★① 自己紹介も、自分のものに変える -->
       <section class="box">
         <h2>プロフィール</h2>
-        <p>ITカレッジ沖縄の学生です。休みの日は海か山にいます。</p>
+        <p>ITカレッジ沖縄の学生です。甘いものが好きです。</p>
       </section>
+
       <section class="box">
         <h2>カテゴリ</h2>
         <ul>
-          <li>食べもの</li>
-          <li>場所</li>
-          <li>趣味</li>
+          <li>スイーツ</li>
+          <li>ケーキ</li>
+          <li>チョコレート</li>
         </ul>
       </section>
     </aside>
   </div>
 
   <footer class="site-footer">
-    <small>&copy; 2026 わたしの好きなもの図鑑</small>
+    <small>&copy; 2026 わたしの好きなケーキ図鑑</small>
   </footer>
 </body>
+
 </html>
