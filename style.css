@@ -56,8 +56,15 @@ main {
 }
 .tile {
   background: var(--card-color);
-  border-radius: 8px;
-  overflow: hidden;   /* 角丸からはみ出した画像を切る */
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 .tile-img,
 .tile img {
