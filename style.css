@@ -92,11 +92,36 @@ main {
 
 /* ===== スマホ（767px 以下） ===== */
 /* ★⑦ 切りかわる幅や、スマホでの列の数を変えてみよう */
+/* ===== スマホ（767px 以下） ===== */
 @media (max-width: 767px) {
   .container {
     flex-direction: column;
+    margin: 20px auto;
+    gap: 16px;
   }
+
   .tiles {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .site-header {
+    padding: 20px 12px;
+  }
+
+  .site-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .tile-body {
+    padding: 8px;
+  }
+
+  .tile-body h3 {
+    font-size: 1rem;
+  }
+
+  .tile-body p {
+    font-size: 0.85rem;
   }
 }
